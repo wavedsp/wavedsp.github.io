@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WaveDSP | Speech Analysis Programs</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-color: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent-color: #38bdf8;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+        header {
+            text-align: center;
+            padding: 3rem 0;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-color);
+        }
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--accent-color);
+            margin-top: 0;
+        }
+        .bio {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .section-title {
+            font-size: 1.5rem;
+            border-bottom: 2px solid var(--card-bg);
+            padding-bottom: 0.5rem;
+            margin-top: 3rem;
+        }
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        .project-card {
+            background-color: var(--card-bg);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid #334155;
+            transition: transform 0.2s;
+        }
+        .project-card:hover {
+            transform: translateY(-4px);
+        }
+        .project-card h3 {
+            margin-top: 0;
+            color: var(--accent-color);
+        }
+        .project-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+        .tags {
+            margin-top: 1rem;
+        }
+        .tag {
+            background: #334155;
+            color: var(--text-color);
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            margin-right: 0.5rem;
+        }
+        footer {
+            text-align: center;
+            margin-top: 4rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--card-bg);
+            color: var(--text-muted);
+        }
+        a {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>WaveDSP</h1>
+            <p class="subtitle">Speech Analysis Programs</p>
+            <p class="bio">
+                Explore the SAP family of speech analysis programs for Windows, Linux, and macOS.
+            </p>
+        </header>
+
+        <h2 class="section-title">Speech Analysis Programs</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <h3><a href="https://github.com/wavedsp/winsap">WinSap</a></h3>
+                <p>A native Windows application for speech and audio analysis.</p>
+                <div class="tags">
+                    <span class="tag">Windows</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <h3><a href="https://github.com/wavedsp/xsap">XSap</a></h3>
+                <p>A C++17 GTK4 speech and audio analysis application for Linux.</p>
+                <div class="tags">
+                    <span class="tag">Linux</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <h3><a href="https://github.com/wavedsp/msap">MSap</a></h3>
+                <p>A native AppKit speech and audio analysis application for macOS.</p>
+                <div class="tags">
+                    <span class="tag">macOS</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Contact / Footer Section -->
+        <footer>
+            <p><a href="https://github.com/wavedsp">Github profile</a></p>
+            <p>&copy; 2026 WaveDSP. Powered by GitHub Pages.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
